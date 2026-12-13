@@ -21,7 +21,7 @@ no document metadata, so `"title"` is always `nil`.
 
 ```elixir
 # mix.exs
-{:mob_pdf, path: "../mob_pdf"}
+{:mob_pdf, "~> 0.1"}
 
 # mob.exs
 config :mob, :plugins, [:mob_pdf]
@@ -30,6 +30,7 @@ config :mob, :plugins, [:mob_pdf]
 The package is signed; record trust in its key once per host app:
 
 ```sh
+mix deps.get
 mix mob.plugin.trust mob_pdf
 ```
 
